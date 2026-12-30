@@ -1,3 +1,4 @@
+
 <img width="920" height="134" alt="tumblr_082be099054b81bf5256e4d0274519fa_d3b25692_2048" src="https://github.com/user-attachments/assets/fc24e931-cd71-4c80-86d9-752a369fb7fb" />
 
 
@@ -11,18 +12,30 @@
 
  hi im yvette, secretish account yes? if you recognize me thats cool i dont really mind 
  
-  i really love yellowjackets natalie and yvette my ever
-  
-<img width="91" height="63" alt="tumblr_e3323dca1841ca35658ef434a887f834_0ac3dca7_100" src="https://github.com/user-attachments/assets/476105d0-f03c-446a-9e7d-e40dc8eb7821" />
+  i really love yellowjackets natalie and yvette my ever 
+
+
+<img width="91" height="63" alt="tumblr_e3323dca1841ca35658ef434a887f834_0ac3dca7_100" src="https://github.com/user-attachments/assets/476105d0-f03c-446a-9e7d-e40dc8eb7821" /> <div align="center"> 
+misty is my bestfriend and my wolf puppy not platonically 
+<p>dats my world</p>
+
+<i> (i spent a hour on this to realize this is more of lottie themed than yvette ok.)<i>
 
 
 
-  misty is my bestfriend and my wolf puppy not platonically
-
-  dats my world
 
 
 
+
+
+
+
+
+
+
+
+
+<img width="500" height="349" alt="tumblr_02cb5467cae827e396a6966b1aff7b40_11caa720_500" src="https://github.com/user-attachments/assets/4cb29680-b490-4d05-94ef-21183a1e0c24" />
  <div align="center"> 
  <img width="120" height="135" alt="image" src="https://github.com/user-attachments/assets/7e8e1bf3-23c1-480f-8bee-a96b5c1d07c1" />
  <img width="150" height="135" alt="image" src="https://github.com/user-attachments/assets/12e8e657-6c54-4898-8fde-3e763a32d2f6" />
